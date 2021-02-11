@@ -1,0 +1,1 @@
+![What was I thinking 🤔](https://www.linkedin.com/in/terance-f-399b42201)
