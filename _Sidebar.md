@@ -1,0 +1,1 @@
+[![.github/workflows/main.yml](https://github.com/KapedRebooster/github-actions-for-ci/workflows/.github/workflows/main.yml/badge.svg?branch=team-workflow)](https://github.com/KapedRebooster/github-actions-for-ci/workflows/.github/workflows/main.yml/badge.svg?branch=team-workflow)
